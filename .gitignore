@@ -1,0 +1,27 @@
+# macOS / Xcode
+.DS_Store
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+Packages/
+
+# Node / Expo
+node_modules/
+expo-focuspass/node_modules/
+expo-focuspass/.expo/
+expo-focuspass/dist/
+*.log
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Cursor / IDE local
+.idea/
+.vscode/
